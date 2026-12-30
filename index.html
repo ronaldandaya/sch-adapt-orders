@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ADAPT x SJ Shark Order Form | Shark City Hoops</title>
 <meta name="description" content="Order ADAPT SJ Shark tees, long sleeves and hoodies through Shark City Hoops. Pay by Zelle or PayPal.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ADAPT SJ Shark | Shark City Hoops">
+<meta property="og:description" content="Tees, long sleeves and hoodies. In stock now, limited sizes.">
+<meta property="og:url" content="https://adapt.sharkcityhoops.com/">
+<meta property="og:image" content="https://adapt.sharkcityhoops.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -156,14 +164,14 @@ const IMG = {black:'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEB
 // Fallback stock and prices. When live, the Sheet's Inventory tab overrides both.
 const PRODUCTS = [
   {id:'TEE', name:'SJ Shark Tee', price:35, up:5, colors:{
-    Black:{img:'black', stock:{YM:6,YL:8,YXL:7,S:3,M:7,L:8,XL:5,'2XL':2,WS:3,WM:3,WL:2}},
-    White:{img:'white', stock:{YM:6,YL:8,YXL:7,S:3,M:7,L:8,XL:5,'2XL':2,WS:3,WM:3,WL:2}}}},
+    Black:{img:'black', stock:{YM:6,YL:8,YXL:7,S:2,M:5,L:4,XL:5,'2XL':2,WS:2,WM:2,WL:2}},
+    White:{img:'white', stock:{YM:6,YL:8,YXL:7,S:2,M:5,L:4,XL:5,'2XL':2,WS:2,WM:2,WL:2}}}},
   {id:'LS', name:'SJ Shark Long Sleeve', price:40, up:5, colors:{
-    Black:{img:'black', note:'Tee shown. Long sleeve has the same print.', stock:{YM:1,YL:2,YXL:2,S:1,M:2,L:3,XL:1,'2XL':1}},
-    White:{img:'white', note:'Tee shown. Long sleeve has the same print.', stock:{YM:1,YL:1,YXL:2,S:2,M:2,L:2,XL:2,'2XL':1}}}},
+    Black:{img:'black', note:'Tee shown. Long sleeve has the same print.', stock:{YM:1,YL:2,YXL:2,S:1,M:1,L:2,XL:1,'2XL':1}},
+    White:{img:'white', note:'Tee shown. Long sleeve has the same print.', stock:{YM:1,YL:1,YXL:2,S:2,M:1,L:1,XL:2,'2XL':1}}}},
   {id:'HD', name:'SJ Shark Hoodie', price:60, up:0, colors:{
-    Black:{img:'hoodie', stock:{S:2,M:3,L:3}},
-    Gray:{img:'hoodie', note:'Black shown. This one is gray.', stock:{S:2,M:3,L:3}}}}
+    Black:{img:'hoodie', stock:{S:2,M:3,L:2}},
+    Gray:{img:'hoodie', note:'Black shown. This one is gray.', stock:{S:2,M:3,L:2}}}}
 ];
 // ──────────────────────────
 const SIZE = {YM:'Youth M (8)',YL:'Youth L (10)',YXL:'Youth XL (12)',S:'S',M:'M',L:'L',XL:'XL','2XL':'2XL',WS:"Women's S",WM:"Women's M",WL:"Women's L"};
